@@ -1,0 +1,14 @@
+**
+!obs-tls/
+!obs-tls/pom.xml
+!obs-tls/src/
+!obs-tls/src/**
+!obs-loan-service/
+!obs-loan-service/pom.xml
+!obs-loan-service/src/
+!obs-loan-service/src/**
+**/target/
+**/.git/
+**/.env*
+**/*.key
+**/*.pem

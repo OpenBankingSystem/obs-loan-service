@@ -1,0 +1,14 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:loan;MODE=PostgreSQL;DATABASE_TO_LOWER=TRUE;DB_CLOSE_DELAY=-1
+    username: sa
+    password: ""
+  jpa:
+    hibernate:
+      ddl-auto: validate
+server:
+  ssl:
+    enabled: false
+loan:
+  submission:
+    poll-ms: 3600000
